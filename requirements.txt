@@ -5,7 +5,6 @@ langchain-community
 langchain-core
 langchain-google-genai
 pydantic
-langchain_huggingface
 pypdf
 sentence-transformers
 hf_xet
@@ -14,3 +13,6 @@ langchain-tavily
 langchain-openai
 wikipedia
 arxiv
+fastapi
+uvicorn
+mangum
